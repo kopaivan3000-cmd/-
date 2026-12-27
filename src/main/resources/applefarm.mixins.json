@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "farm.apple.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["HeldItemRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
